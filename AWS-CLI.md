@@ -14,6 +14,6 @@ To get all acceptable properties issue the command  <b>aws ec2 describe-snapshot
 
 
 <b> Get list of snapshots created before specified time </b>
-aws ec2 describe-snapshots --filters Name=owner-id,Values=123456789012 --query "Snapshots[?(StartTime<=`2020-03-31`)].[SnapshotId]" --output text
-
+ 
+aws ec2 describe-snapshots --filters Name=owner-id,Values=123456789012 --query "Snapshots[?(StartTime>=`2019-01-01`) && (StartTime<=`2019-12-31`)].[SnapshotId]" --output text
 </pre>
